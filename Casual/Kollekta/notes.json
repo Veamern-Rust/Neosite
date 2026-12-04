@@ -5,12 +5,234 @@
       "name": "Album",
       "folders": [
         {
+          "name": "Chamber 2 (WIP)",
+          "folders": [],
+          "files": [
+            {
+              "name": "Chamber2-Alto_Saxophone.pdf",
+              "path": "Notes/Album/Chamber 2 (WIP)/Chamber2-Alto_Saxophone.pdf"
+            },
+            {
+              "name": "Chamber2-Drum_Kit.pdf",
+              "path": "Notes/Album/Chamber 2 (WIP)/Chamber2-Drum_Kit.pdf"
+            },
+            {
+              "name": "Chamber2-Electric_Bass.pdf",
+              "path": "Notes/Album/Chamber 2 (WIP)/Chamber2-Electric_Bass.pdf"
+            },
+            {
+              "name": "Chamber2-Electric_Guitar.pdf",
+              "path": "Notes/Album/Chamber 2 (WIP)/Chamber2-Electric_Guitar.pdf"
+            },
+            {
+              "name": "Chamber2-Electric_Piano.pdf",
+              "path": "Notes/Album/Chamber 2 (WIP)/Chamber2-Electric_Piano.pdf"
+            },
+            {
+              "name": "Chamber2-Piano.pdf",
+              "path": "Notes/Album/Chamber 2 (WIP)/Chamber2-Piano.pdf"
+            },
+            {
+              "name": "Chamber2-Saw_Synthesizer.pdf",
+              "path": "Notes/Album/Chamber 2 (WIP)/Chamber2-Saw_Synthesizer.pdf"
+            },
+            {
+              "name": "Chamber2-Shaker.pdf",
+              "path": "Notes/Album/Chamber 2 (WIP)/Chamber2-Shaker.pdf"
+            },
+            {
+              "name": "Chamber2-Tambourine.pdf",
+              "path": "Notes/Album/Chamber 2 (WIP)/Chamber2-Tambourine.pdf"
+            },
+            {
+              "name": "Chamber2-Trumpet_in_Bb.pdf",
+              "path": "Notes/Album/Chamber 2 (WIP)/Chamber2-Trumpet_in_Bb.pdf"
+            },
+            {
+              "name": "Chamber2.pdf",
+              "path": "Notes/Album/Chamber 2 (WIP)/Chamber2.pdf"
+            }
+          ]
+        },
+        {
+          "name": "DocumentPro",
+          "folders": [],
+          "files": [
+            {
+              "name": "Documentpro-Alto_Saxophone.pdf",
+              "path": "Notes/Album/DocumentPro/Documentpro-Alto_Saxophone.pdf"
+            },
+            {
+              "name": "Documentpro-Drum_Kit.pdf",
+              "path": "Notes/Album/DocumentPro/Documentpro-Drum_Kit.pdf"
+            },
+            {
+              "name": "Documentpro-Electric_Bass.pdf",
+              "path": "Notes/Album/DocumentPro/Documentpro-Electric_Bass.pdf"
+            },
+            {
+              "name": "Documentpro-Electric_Piano.pdf",
+              "path": "Notes/Album/DocumentPro/Documentpro-Electric_Piano.pdf"
+            },
+            {
+              "name": "Documentpro-Pad_Synthesizer.pdf",
+              "path": "Notes/Album/DocumentPro/Documentpro-Pad_Synthesizer.pdf"
+            },
+            {
+              "name": "Documentpro-Tenor_Saxophone.pdf",
+              "path": "Notes/Album/DocumentPro/Documentpro-Tenor_Saxophone.pdf"
+            },
+            {
+              "name": "Documentpro-Violin.pdf",
+              "path": "Notes/Album/DocumentPro/Documentpro-Violin.pdf"
+            },
+            {
+              "name": "Documentpro.pdf",
+              "path": "Notes/Album/DocumentPro/Documentpro.pdf"
+            }
+          ]
+        },
+        {
+          "name": "Goodman",
+          "folders": [],
+          "files": [
+            {
+              "name": "Goodman-Alto_Saxophone.pdf",
+              "path": "Notes/Album/Goodman/Goodman-Alto_Saxophone.pdf"
+            },
+            {
+              "name": "Goodman-Drum_Kit.pdf",
+              "path": "Notes/Album/Goodman/Goodman-Drum_Kit.pdf"
+            },
+            {
+              "name": "Goodman-Electric_Bass.pdf",
+              "path": "Notes/Album/Goodman/Goodman-Electric_Bass.pdf"
+            },
+            {
+              "name": "Goodman-Piano.pdf",
+              "path": "Notes/Album/Goodman/Goodman-Piano.pdf"
+            },
+            {
+              "name": "Goodman-Tenor_Saxophone.pdf",
+              "path": "Notes/Album/Goodman/Goodman-Tenor_Saxophone.pdf"
+            },
+            {
+              "name": "Goodman-Violin.pdf",
+              "path": "Notes/Album/Goodman/Goodman-Violin.pdf"
+            },
+            {
+              "name": "Goodman.pdf",
+              "path": "Notes/Album/Goodman/Goodman.pdf"
+            }
+          ]
+        },
+        {
           "name": "IAEMW",
           "folders": [],
           "files": [
             {
-              "name": "IA2-Trumpet_in_Bb.pdf",
-              "path": "Notes/Album/IAEMW/IA2-Trumpet_in_Bb.pdf"
+              "name": "IAEMW-Alto_Saxophone.pdf",
+              "path": "Notes/Album/IAEMW/IAEMW-Alto_Saxophone.pdf"
+            },
+            {
+              "name": "IAEMW-Drum_Kit.pdf",
+              "path": "Notes/Album/IAEMW/IAEMW-Drum_Kit.pdf"
+            },
+            {
+              "name": "IAEMW-Electric_Bass.pdf",
+              "path": "Notes/Album/IAEMW/IAEMW-Electric_Bass.pdf"
+            },
+            {
+              "name": "IAEMW-Electric_Guitar.pdf",
+              "path": "Notes/Album/IAEMW/IAEMW-Electric_Guitar.pdf"
+            },
+            {
+              "name": "IAEMW-Electric_Piano.pdf",
+              "path": "Notes/Album/IAEMW/IAEMW-Electric_Piano.pdf"
+            },
+            {
+              "name": "IAEMW-Piano.pdf",
+              "path": "Notes/Album/IAEMW/IAEMW-Piano.pdf"
+            },
+            {
+              "name": "IAEMW-Soundtrack_Synthesizer.pdf",
+              "path": "Notes/Album/IAEMW/IAEMW-Soundtrack_Synthesizer.pdf"
+            },
+            {
+              "name": "IAEMW-Tenor_Saxophone.pdf",
+              "path": "Notes/Album/IAEMW/IAEMW-Tenor_Saxophone.pdf"
+            },
+            {
+              "name": "IAEMW-Trumpet_in_Bb.pdf",
+              "path": "Notes/Album/IAEMW/IAEMW-Trumpet_in_Bb.pdf"
+            },
+            {
+              "name": "IAEMW-Trumpet_in_Bb_2.pdf",
+              "path": "Notes/Album/IAEMW/IAEMW-Trumpet_in_Bb_2.pdf"
+            },
+            {
+              "name": "IAEMW.pdf",
+              "path": "Notes/Album/IAEMW/IAEMW.pdf"
+            }
+          ]
+        },
+        {
+          "name": "The Un (WIP)",
+          "folders": [],
+          "files": [
+            {
+              "name": "The un-Brass_Synthesizer.pdf",
+              "path": "Notes/Album/The Un (WIP)/The un-Brass_Synthesizer.pdf"
+            },
+            {
+              "name": "The un-Drum_Kit.pdf",
+              "path": "Notes/Album/The Un (WIP)/The un-Drum_Kit.pdf"
+            },
+            {
+              "name": "The un-Electric_Bass.pdf",
+              "path": "Notes/Album/The Un (WIP)/The un-Electric_Bass.pdf"
+            },
+            {
+              "name": "The un-Electric_Piano.pdf",
+              "path": "Notes/Album/The Un (WIP)/The un-Electric_Piano.pdf"
+            },
+            {
+              "name": "The un-Trumpet_in_Bb.pdf",
+              "path": "Notes/Album/The Un (WIP)/The un-Trumpet_in_Bb.pdf"
+            },
+            {
+              "name": "The un.pdf",
+              "path": "Notes/Album/The Un (WIP)/The un.pdf"
+            }
+          ]
+        },
+        {
+          "name": "UpnUp",
+          "folders": [],
+          "files": [
+            {
+              "name": "upnup-Drum_Kit.pdf",
+              "path": "Notes/Album/UpnUp/upnup-Drum_Kit.pdf"
+            },
+            {
+              "name": "upnup-Electric_Bass.pdf",
+              "path": "Notes/Album/UpnUp/upnup-Electric_Bass.pdf"
+            },
+            {
+              "name": "upnup-Electric_Guitar.pdf",
+              "path": "Notes/Album/UpnUp/upnup-Electric_Guitar.pdf"
+            },
+            {
+              "name": "upnup-Electric_Piano.pdf",
+              "path": "Notes/Album/UpnUp/upnup-Electric_Piano.pdf"
+            },
+            {
+              "name": "upnup-Ondes_Martenot.pdf",
+              "path": "Notes/Album/UpnUp/upnup-Ondes_Martenot.pdf"
+            },
+            {
+              "name": "upnup.pdf",
+              "path": "Notes/Album/UpnUp/upnup.pdf"
             }
           ]
         }
@@ -19,8 +241,41 @@
     },
     {
       "name": "Gigs",
-      "folders": [],
+      "folders": [
+        {
+          "name": "RC 2026",
+          "folders": [],
+          "files": [
+            {
+              "name": "DOWN FOR DOUBLE EPRINT-Tenor Sax 2.pdf",
+              "path": "Notes/Gigs/RC 2026/DOWN FOR DOUBLE EPRINT-Tenor Sax 2.pdf"
+            },
+            {
+              "name": "Four on Six - Tenor Sax 1.pdf",
+              "path": "Notes/Gigs/RC 2026/Four on Six - Tenor Sax 1.pdf"
+            },
+            {
+              "name": "Hay Burner - Tenor Sax 1.pdf",
+              "path": "Notes/Gigs/RC 2026/Hay Burner - Tenor Sax 1.pdf"
+            },
+            {
+              "name": "In The Stone - Tenor Sax 2.pdf",
+              "path": "Notes/Gigs/RC 2026/In The Stone - Tenor Sax 2.pdf"
+            }
+          ]
+        }
+      ],
       "files": []
+    },
+    {
+      "name": "Material",
+      "folders": [],
+      "files": [
+        {
+          "name": "C Skala.pdf",
+          "path": "Notes/Material/C Skala.pdf"
+        }
+      ]
     },
     {
       "name": "Repetoare",
@@ -42,9 +297,26 @@
           "files": []
         },
         {
-          "name": "Game OST",
+          "name": "Jazz",
           "folders": [],
-          "files": []
+          "files": [
+            {
+              "name": "RealBook1C.pdf",
+              "path": "Notes/Repetoare/Jazz/RealBook1C.pdf"
+            },
+            {
+              "name": "RealBook2C.pdf",
+              "path": "Notes/Repetoare/Jazz/RealBook2C.pdf"
+            },
+            {
+              "name": "RealBook3C.pdf",
+              "path": "Notes/Repetoare/Jazz/RealBook3C.pdf"
+            },
+            {
+              "name": "RealBook6C.pdf",
+              "path": "Notes/Repetoare/Jazz/RealBook6C.pdf"
+            }
+          ]
         },
         {
           "name": "Smooth Jazz",
@@ -5313,11 +5585,6 @@
               "name": "Kollekta Fakebook",
               "folders": [
                 {
-                  "name": "Bossa Nova",
-                  "folders": [],
-                  "files": []
-                },
-                {
                   "name": "Cool Jazz",
                   "folders": [
                     {
@@ -5405,11 +5672,6 @@
                   "files": []
                 },
                 {
-                  "name": "Downtempo",
-                  "folders": [],
-                  "files": []
-                },
-                {
                   "name": "Funk",
                   "folders": [
                     {
@@ -5423,21 +5685,6 @@
                       ]
                     }
                   ],
-                  "files": []
-                },
-                {
-                  "name": "Hot Jazz",
-                  "folders": [],
-                  "files": []
-                },
-                {
-                  "name": "Philadelphia Soul",
-                  "folders": [],
-                  "files": []
-                },
-                {
-                  "name": "Smooth Jazz",
-                  "folders": [],
                   "files": []
                 }
               ],
