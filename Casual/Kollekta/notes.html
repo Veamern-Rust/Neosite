@@ -15,6 +15,8 @@
 
 	<body>
 
+		<div id="root">Loading...</div>
+
 		<header>
 		</header>
 
@@ -24,6 +26,114 @@
 
 		<footer>
 		</footer>
+
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script>
+if (window.pdfjsLib) {
+  pdfjsLib.GlobalWorkerOptions.workerSrc =
+    "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+}
+ 
+const IMAGE_EXT = ["png", "jpg", "jpeg", "gif", "webp", "svg"];
+ 
+function ext(name) {
+  return name.split(".").pop().toLowerCase();
+}
+ 
+function title(name) {
+  return name.replace(/\.[^.]+$/, "").replace(/[_]+/g, " ");
+}
+ 
+function el(tag, props = {}, children = []) {
+  const e = document.createElement(tag);
+  Object.assign(e, props);
+  children.forEach(c => e.append(c));
+  return e;
+}
+ 
+// ---- thumbnails --------------------------------------------------------
+ 
+function thumbImage(file) {
+  return el("img", { src: encodeURI(file.path), alt: title(file.name), loading: "lazy", width: 150 });
+}
+ 
+function thumbPdf(file) {
+  const canvas = el("canvas");
+  if (!window.pdfjsLib) return el("span", { textContent: "[PDF]" });
+  pdfjsLib.getDocument(encodeURI(file.path)).promise
+    .then(pdf => pdf.getPage(1))
+    .then(page => {
+      const base = page.getViewport({ scale: 1 });
+      const viewport = page.getViewport({ scale: 150 / base.width });
+      canvas.width = viewport.width;
+      canvas.height = viewport.height;
+      return page.render({ canvasContext: canvas.getContext("2d"), viewport }).promise;
+    })
+    .catch(() => canvas.replaceWith(el("span", { textContent: "[PDF]" })));
+  return canvas;
+}
+ 
+function thumbOther(file) {
+  return el("span", { textContent: "[" + ext(file.name).toUpperCase() + "]" });
+}
+ 
+function makeThumb(file) {
+  const e = ext(file.name);
+  if (IMAGE_EXT.includes(e)) return thumbImage(file);
+  if (e === "pdf") return thumbPdf(file);
+  return thumbOther(file); // musicxml etc.
+}
+ 
+// ---- rendering ---------------------------------------------------------
+ 
+function renderFile(file) {
+  const link = el("a", { href: encodeURI(file.path), target: "_blank" }, [makeThumb(file)]);
+  return el("figure", { style: "display:inline-block; margin:8px; text-align:center; vertical-align:top;" }, [
+    link,
+    el("figcaption", {}, [el("a", { href: encodeURI(file.path), target: "_blank", textContent: title(file.name) })])
+  ]);
+}
+ 
+// Content is built lazily the first time a dropdown is opened,
+// so we don't render hundreds of PDFs on page load.
+function renderFolder(folder) {
+  const details = el("details");
+  details.append(el("summary", { textContent: folder.name }));
+ 
+  let built = false;
+  details.addEventListener("toggle", () => {
+    if (!details.open || built) return;
+    built = true;
+ 
+    folder.folders.forEach(sub => details.append(renderFolder(sub)));
+ 
+    if (folder.files.length) {
+      const gallery = el("div");
+      folder.files.forEach(f => gallery.append(renderFile(f)));
+      details.append(gallery);
+    }
+  });
+  return details;
+}
+ 
+fetch("notes.json")
+  .then(r => r.json())
+  .then(root => {
+    const container = document.getElementById("root");
+    container.textContent = "";
+ 
+    root.folders.forEach(f => container.append(renderFolder(f)));
+ 
+    if (root.files.length) {
+      const gallery = el("div");
+      root.files.forEach(f => gallery.append(renderFile(f)));
+      container.append(gallery);
+    }
+  })
+  .catch(err => {
+    document.getElementById("root").textContent = "Could not load notes.json: " + err;
+  });
+</script>
 
 	</body>
 
