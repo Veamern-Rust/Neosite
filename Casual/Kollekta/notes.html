@@ -10,18 +10,19 @@
 		<script></script>
 		<link rel='stylesheet' type='text/css' href='#'>
 		<style></style>
+
+		<script src="https://cdn.tailwindcss.com/3.4.17"></script>
 	</head>
 
 
-	<body>
-
-		<div id="root">Loading...</div>
+	<body class="bg-stone-50 text-stone-900 antialiased">
 
 		<header>
 		</header>
 
-		<main>
-			<p>bruh</p>
+		<main class="mx-auto max-w-5xl px-4 py-6 sm:px-6 sm:py-10">
+			<h1 class="mb-6 text-2xl font-semibold sm:text-3xl">Vetles Notegrav</h1>
+			<div id="root" class="space-y-2">Loading...</div>
 		</main>
 
 		<footer>
@@ -35,14 +36,8 @@ if (window.pdfjsLib) {
 }
  
 const IMAGE_EXT = ["png", "jpg", "jpeg", "gif", "webp", "svg"];
- 
-function ext(name) {
-  return name.split(".").pop().toLowerCase();
-}
- 
-function title(name) {
-  return name.replace(/\.[^.]+$/, "").replace(/[_]+/g, " ");
-}
+const ext = n => n.split(".").pop().toLowerCase();
+const title = n => n.replace(/\.[^.]+$/, "").replace(/_+/g, " ");
  
 function el(tag, props = {}, children = []) {
   const e = document.createElement(tag);
@@ -51,90 +46,135 @@ function el(tag, props = {}, children = []) {
   return e;
 }
  
-// ---- thumbnails --------------------------------------------------------
+// ---- PDF render queue: only 2 at a time, keeps iOS Safari memory in check ----
+const queue = [];
+let active = 0;
+const MAX_ACTIVE = 2;
+function enqueue(task) { queue.push(task); pump(); }
+function pump() {
+  while (active < MAX_ACTIVE && queue.length) {
+    const task = queue.shift();
+    active++;
+    task().catch(() => {}).finally(() => { active--; pump(); });
+  }
+}
+ 
+// ---- thumbnails ----
+const THUMB_BOX =
+  "flex aspect-[3/4] items-center justify-center overflow-hidden rounded-md border border-stone-200 bg-white shadow-sm";
+const THUMB_FIT = "max-h-full max-w-full object-contain";
+ 
+function placeholder(label) {
+  return el("span", { className: "text-xs font-medium text-stone-400", textContent: label });
+}
  
 function thumbImage(file) {
-  return el("img", { src: encodeURI(file.path), alt: title(file.name), loading: "lazy", width: 150 });
+  return el("img", {
+    src: encodeURI(file.path), alt: title(file.name), loading: "lazy", className: THUMB_FIT
+  });
 }
  
 function thumbPdf(file) {
-  const canvas = el("canvas");
-  if (!window.pdfjsLib) return el("span", { textContent: "[PDF]" });
-  pdfjsLib.getDocument(encodeURI(file.path)).promise
-    .then(pdf => pdf.getPage(1))
-    .then(page => {
-      const base = page.getViewport({ scale: 1 });
-      const viewport = page.getViewport({ scale: 150 / base.width });
-      canvas.width = viewport.width;
-      canvas.height = viewport.height;
-      return page.render({ canvasContext: canvas.getContext("2d"), viewport }).promise;
-    })
-    .catch(() => canvas.replaceWith(el("span", { textContent: "[PDF]" })));
-  return canvas;
-}
+  const holder = el("span", { className: "contents" });
+  holder.append(placeholder("PDF"));
+  if (!window.pdfjsLib) return holder;
  
-function thumbOther(file) {
-  return el("span", { textContent: "[" + ext(file.name).toUpperCase() + "]" });
+  enqueue(() =>
+    pdfjsLib.getDocument(encodeURI(file.path)).promise.then(pdf =>
+      pdf.getPage(1).then(page => {
+        const base = page.getViewport({ scale: 1 });
+        const viewport = page.getViewport({ scale: 300 / base.width });
+        const canvas = el("canvas", { className: THUMB_FIT });
+        canvas.width = viewport.width;
+        canvas.height = viewport.height;
+        return page.render({ canvasContext: canvas.getContext("2d"), viewport }).promise
+          .then(() => { holder.replaceChildren(canvas); })
+          .finally(() => pdf.destroy());
+      })
+    )
+  );
+  return holder;
 }
  
 function makeThumb(file) {
   const e = ext(file.name);
   if (IMAGE_EXT.includes(e)) return thumbImage(file);
   if (e === "pdf") return thumbPdf(file);
-  return thumbOther(file); // musicxml etc.
+  return placeholder(e.toUpperCase()); // musicxml etc.
 }
  
-// ---- rendering ---------------------------------------------------------
- 
+// ---- rendering ----
 function renderFile(file) {
-  const link = el("a", { href: encodeURI(file.path), target: "_blank" }, [makeThumb(file)]);
-  return el("figure", { style: "display:inline-block; margin:8px; text-align:center; vertical-align:top;" }, [
-    link,
-    el("figcaption", {}, [el("a", { href: encodeURI(file.path), target: "_blank", textContent: title(file.name) })])
+  const link = el("a", {
+    href: encodeURI(file.path), target: "_blank", rel: "noopener",
+    className: "group block"
+  }, [
+    el("div", { className: THUMB_BOX + " transition group-active:scale-95 sm:group-hover:shadow-md" }, [makeThumb(file)]),
+    el("div", {
+      className: "mt-2 line-clamp-2 break-words text-center text-sm leading-tight",
+      textContent: title(file.name)
+    })
   ]);
+  return link;
 }
  
-// Content is built lazily the first time a dropdown is opened,
-// so we don't render hundreds of PDFs on page load.
-function renderFolder(folder) {
-  const details = el("details");
-  details.append(el("summary", { textContent: folder.name }));
+function renderGallery(files) {
+  const grid = el("div", {
+    className: "grid grid-cols-2 gap-3 py-3 sm:grid-cols-3 sm:gap-4 md:grid-cols-4 lg:grid-cols-6"
+  });
+  files.forEach(f => grid.append(renderFile(f)));
+  return grid;
+}
  
+function renderFolder(folder) {
+  const details = el("details", {
+    className: "group/f overflow-hidden rounded-lg border border-stone-200 bg-white"
+  });
+ 
+  // list-none + webkit marker rule: Safari still draws its own arrow otherwise
+  const summary = el("summary", {
+    className:
+      "flex min-h-[48px] cursor-pointer list-none items-center justify-between gap-3 px-4 py-3 " +
+      "font-medium select-none active:bg-stone-100 [&::-webkit-details-marker]:hidden"
+  }, [
+    el("span", { textContent: folder.name }),
+    el("span", {
+      className: "text-stone-400 transition-transform group-open/f:rotate-90",
+      textContent: "›"
+    })
+  ]);
+  details.append(summary);
+ 
+  // Build contents lazily on first open
+  const body = el("div", { className: "space-y-2 border-t border-stone-200 px-3 pb-3" });
   let built = false;
   details.addEventListener("toggle", () => {
     if (!details.open || built) return;
     built = true;
- 
-    folder.folders.forEach(sub => details.append(renderFolder(sub)));
- 
-    if (folder.files.length) {
-      const gallery = el("div");
-      folder.files.forEach(f => gallery.append(renderFile(f)));
-      details.append(gallery);
+    if (folder.files.length) body.append(renderGallery(folder.files));
+    if (folder.folders.length) {
+      const subs = el("div", { className: "space-y-2 pt-3" });
+      folder.folders.forEach(s => subs.append(renderFolder(s)));
+      body.append(subs);
     }
+    details.append(body);
   });
   return details;
 }
  
 fetch("notes.json")
-  .then(r => r.json())
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
   .then(root => {
     const container = document.getElementById("root");
     container.textContent = "";
- 
     root.folders.forEach(f => container.append(renderFolder(f)));
- 
-    if (root.files.length) {
-      const gallery = el("div");
-      root.files.forEach(f => gallery.append(renderFile(f)));
-      container.append(gallery);
-    }
+    if (root.files.length) container.append(renderGallery(root.files));
   })
   .catch(err => {
-    document.getElementById("root").textContent = "Could not load notes.json: " + err;
+    document.getElementById("root").textContent = "Could not load notes.json (" + err + ")";
   });
 </script>
-
+	
 	</body>
 
 
