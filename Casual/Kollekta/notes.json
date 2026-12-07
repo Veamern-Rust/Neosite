@@ -10271,6 +10271,60 @@
               ]
             },
             {
+              "name": "Bramble Blast - Super Smash Bros Brawl",
+              "folders": [],
+              "files": [
+                {
+                  "name": "Stickerbush_SymphonyBramble_Blast-Drumset.pdf",
+                  "path": "Notes/Repetoare/VGM/Bramble Blast - Super Smash Bros Brawl/Stickerbush_SymphonyBramble_Blast-Drumset.pdf"
+                },
+                {
+                  "name": "Stickerbush_SymphonyBramble_Blast-アコースティックギター.pdf",
+                  "path": "Notes/Repetoare/VGM/Bramble Blast - Super Smash Bros Brawl/Stickerbush_SymphonyBramble_Blast-アコースティックギター.pdf"
+                },
+                {
+                  "name": "Stickerbush_SymphonyBramble_Blast-アコースティックギター_(TAB譜).pdf",
+                  "path": "Notes/Repetoare/VGM/Bramble Blast - Super Smash Bros Brawl/Stickerbush_SymphonyBramble_Blast-アコースティックギター_(TAB譜).pdf"
+                },
+                {
+                  "name": "Stickerbush_SymphonyBramble_Blast-エレクトリックベース.pdf",
+                  "path": "Notes/Repetoare/VGM/Bramble Blast - Super Smash Bros Brawl/Stickerbush_SymphonyBramble_Blast-エレクトリックベース.pdf"
+                },
+                {
+                  "name": "Stickerbush_SymphonyBramble_Blast-グロッケンシュピール.pdf",
+                  "path": "Notes/Repetoare/VGM/Bramble Blast - Super Smash Bros Brawl/Stickerbush_SymphonyBramble_Blast-グロッケンシュピール.pdf"
+                },
+                {
+                  "name": "Stickerbush_SymphonyBramble_Blast-シンバル.pdf",
+                  "path": "Notes/Repetoare/VGM/Bramble Blast - Super Smash Bros Brawl/Stickerbush_SymphonyBramble_Blast-シンバル.pdf"
+                },
+                {
+                  "name": "Stickerbush_SymphonyBramble_Blast-チェロ.pdf",
+                  "path": "Notes/Repetoare/VGM/Bramble Blast - Super Smash Bros Brawl/Stickerbush_SymphonyBramble_Blast-チェロ.pdf"
+                },
+                {
+                  "name": "Stickerbush_SymphonyBramble_Blast-ブライトネスシンセサイザー.pdf",
+                  "path": "Notes/Repetoare/VGM/Bramble Blast - Super Smash Bros Brawl/Stickerbush_SymphonyBramble_Blast-ブライトネスシンセサイザー.pdf"
+                },
+                {
+                  "name": "Stickerbush_SymphonyBramble_Blast-レインシンセサイザー.pdf",
+                  "path": "Notes/Repetoare/VGM/Bramble Blast - Super Smash Bros Brawl/Stickerbush_SymphonyBramble_Blast-レインシンセサイザー.pdf"
+                },
+                {
+                  "name": "Stickerbush_SymphonyBramble_Blast-ヴァイオリン.pdf",
+                  "path": "Notes/Repetoare/VGM/Bramble Blast - Super Smash Bros Brawl/Stickerbush_SymphonyBramble_Blast-ヴァイオリン.pdf"
+                },
+                {
+                  "name": "Stickerbush_SymphonyBramble_Blast-ヴァイオリン_(1).pdf",
+                  "path": "Notes/Repetoare/VGM/Bramble Blast - Super Smash Bros Brawl/Stickerbush_SymphonyBramble_Blast-ヴァイオリン_(1).pdf"
+                },
+                {
+                  "name": "Stickerbush_SymphonyBramble_Blast.pdf",
+                  "path": "Notes/Repetoare/VGM/Bramble Blast - Super Smash Bros Brawl/Stickerbush_SymphonyBramble_Blast.pdf"
+                }
+              ]
+            },
+            {
               "name": "Bubblaine - Super Mario Odyssey",
               "folders": [],
               "files": [
@@ -10342,7 +10396,100 @@
             },
             {
               "name": "Dolphin Shoals - Mario Kart 8",
-              "folders": [],
+              "folders": [
+                {
+                  "name": "Original Key",
+                  "folders": [],
+                  "files": [
+                    {
+                      "name": "Dolphin_Shoals__Mario_Kart_8-Alto_Sax..pdf",
+                      "path": "Notes/Repetoare/VGM/Dolphin Shoals - Mario Kart 8/Original Key/Dolphin_Shoals__Mario_Kart_8-Alto_Sax..pdf"
+                    },
+                    {
+                      "name": "Dolphin_Shoals__Mario_Kart_8-Alto_Saxophone.pdf",
+                      "path": "Notes/Repetoare/VGM/Dolphin Shoals - Mario Kart 8/Original Key/Dolphin_Shoals__Mario_Kart_8-Alto_Saxophone.pdf"
+                    },
+                    {
+                      "name": "Dolphin_Shoals__Mario_Kart_8-Bass_Guitar.pdf",
+                      "path": "Notes/Repetoare/VGM/Dolphin Shoals - Mario Kart 8/Original Key/Dolphin_Shoals__Mario_Kart_8-Bass_Guitar.pdf"
+                    },
+                    {
+                      "name": "Dolphin_Shoals__Mario_Kart_8-Drums.pdf",
+                      "path": "Notes/Repetoare/VGM/Dolphin Shoals - Mario Kart 8/Original Key/Dolphin_Shoals__Mario_Kart_8-Drums.pdf"
+                    },
+                    {
+                      "name": "Dolphin_Shoals__Mario_Kart_8-Jazz_Guitar.pdf",
+                      "path": "Notes/Repetoare/VGM/Dolphin Shoals - Mario Kart 8/Original Key/Dolphin_Shoals__Mario_Kart_8-Jazz_Guitar.pdf"
+                    },
+                    {
+                      "name": "Dolphin_Shoals__Mario_Kart_8-Maracas.pdf",
+                      "path": "Notes/Repetoare/VGM/Dolphin Shoals - Mario Kart 8/Original Key/Dolphin_Shoals__Mario_Kart_8-Maracas.pdf"
+                    },
+                    {
+                      "name": "Dolphin_Shoals__Mario_Kart_8-Piano.pdf",
+                      "path": "Notes/Repetoare/VGM/Dolphin Shoals - Mario Kart 8/Original Key/Dolphin_Shoals__Mario_Kart_8-Piano.pdf"
+                    },
+                    {
+                      "name": "Dolphin_Shoals__Mario_Kart_8-Synthesizer.pdf",
+                      "path": "Notes/Repetoare/VGM/Dolphin Shoals - Mario Kart 8/Original Key/Dolphin_Shoals__Mario_Kart_8-Synthesizer.pdf"
+                    },
+                    {
+                      "name": "Dolphin_Shoals__Mario_Kart_8-Tenor_Saxophone.pdf",
+                      "path": "Notes/Repetoare/VGM/Dolphin Shoals - Mario Kart 8/Original Key/Dolphin_Shoals__Mario_Kart_8-Tenor_Saxophone.pdf"
+                    },
+                    {
+                      "name": "Dolphin_Shoals__Mario_Kart_8.pdf",
+                      "path": "Notes/Repetoare/VGM/Dolphin Shoals - Mario Kart 8/Original Key/Dolphin_Shoals__Mario_Kart_8.pdf"
+                    }
+                  ]
+                },
+                {
+                  "name": "Tenor Key",
+                  "folders": [],
+                  "files": [
+                    {
+                      "name": "Dolphin_Shoals__Mario_Kart_8-Alto_Sax..pdf",
+                      "path": "Notes/Repetoare/VGM/Dolphin Shoals - Mario Kart 8/Tenor Key/Dolphin_Shoals__Mario_Kart_8-Alto_Sax..pdf"
+                    },
+                    {
+                      "name": "Dolphin_Shoals__Mario_Kart_8-Alto_Saxophone.pdf",
+                      "path": "Notes/Repetoare/VGM/Dolphin Shoals - Mario Kart 8/Tenor Key/Dolphin_Shoals__Mario_Kart_8-Alto_Saxophone.pdf"
+                    },
+                    {
+                      "name": "Dolphin_Shoals__Mario_Kart_8-Bass_Guitar.pdf",
+                      "path": "Notes/Repetoare/VGM/Dolphin Shoals - Mario Kart 8/Tenor Key/Dolphin_Shoals__Mario_Kart_8-Bass_Guitar.pdf"
+                    },
+                    {
+                      "name": "Dolphin_Shoals__Mario_Kart_8-Drums.pdf",
+                      "path": "Notes/Repetoare/VGM/Dolphin Shoals - Mario Kart 8/Tenor Key/Dolphin_Shoals__Mario_Kart_8-Drums.pdf"
+                    },
+                    {
+                      "name": "Dolphin_Shoals__Mario_Kart_8-Jazz_Guitar.pdf",
+                      "path": "Notes/Repetoare/VGM/Dolphin Shoals - Mario Kart 8/Tenor Key/Dolphin_Shoals__Mario_Kart_8-Jazz_Guitar.pdf"
+                    },
+                    {
+                      "name": "Dolphin_Shoals__Mario_Kart_8-Maracas.pdf",
+                      "path": "Notes/Repetoare/VGM/Dolphin Shoals - Mario Kart 8/Tenor Key/Dolphin_Shoals__Mario_Kart_8-Maracas.pdf"
+                    },
+                    {
+                      "name": "Dolphin_Shoals__Mario_Kart_8-Piano.pdf",
+                      "path": "Notes/Repetoare/VGM/Dolphin Shoals - Mario Kart 8/Tenor Key/Dolphin_Shoals__Mario_Kart_8-Piano.pdf"
+                    },
+                    {
+                      "name": "Dolphin_Shoals__Mario_Kart_8-Synthesizer.pdf",
+                      "path": "Notes/Repetoare/VGM/Dolphin Shoals - Mario Kart 8/Tenor Key/Dolphin_Shoals__Mario_Kart_8-Synthesizer.pdf"
+                    },
+                    {
+                      "name": "Dolphin_Shoals__Mario_Kart_8-Tenor_Saxophone.pdf",
+                      "path": "Notes/Repetoare/VGM/Dolphin Shoals - Mario Kart 8/Tenor Key/Dolphin_Shoals__Mario_Kart_8-Tenor_Saxophone.pdf"
+                    },
+                    {
+                      "name": "Dolphin_Shoals__Mario_Kart_8.pdf",
+                      "path": "Notes/Repetoare/VGM/Dolphin Shoals - Mario Kart 8/Tenor Key/Dolphin_Shoals__Mario_Kart_8.pdf"
+                    }
+                  ]
+                }
+              ],
               "files": [
                 {
                   "name": "Dolphin Shoals (2).pdf",
@@ -10459,6 +10606,134 @@
               ]
             },
             {
+              "name": "Jump Up Superstar - Super Mario Odyssey",
+              "folders": [],
+              "files": [
+                {
+                  "name": "Jump_Up_Superstar-Alto_Sax_1.pdf",
+                  "path": "Notes/Repetoare/VGM/Jump Up Superstar - Super Mario Odyssey/Jump_Up_Superstar-Alto_Sax_1.pdf"
+                },
+                {
+                  "name": "Jump_Up_Superstar-Alto_Sax_2.pdf",
+                  "path": "Notes/Repetoare/VGM/Jump Up Superstar - Super Mario Odyssey/Jump_Up_Superstar-Alto_Sax_2.pdf"
+                },
+                {
+                  "name": "Jump_Up_Superstar-Bari_Sax.pdf",
+                  "path": "Notes/Repetoare/VGM/Jump Up Superstar - Super Mario Odyssey/Jump_Up_Superstar-Bari_Sax.pdf"
+                },
+                {
+                  "name": "Jump_Up_Superstar-Bass.pdf",
+                  "path": "Notes/Repetoare/VGM/Jump Up Superstar - Super Mario Odyssey/Jump_Up_Superstar-Bass.pdf"
+                },
+                {
+                  "name": "Jump_Up_Superstar-Bass_Trombone.pdf",
+                  "path": "Notes/Repetoare/VGM/Jump Up Superstar - Super Mario Odyssey/Jump_Up_Superstar-Bass_Trombone.pdf"
+                },
+                {
+                  "name": "Jump_Up_Superstar-Drums.pdf",
+                  "path": "Notes/Repetoare/VGM/Jump Up Superstar - Super Mario Odyssey/Jump_Up_Superstar-Drums.pdf"
+                },
+                {
+                  "name": "Jump_Up_Superstar-Electric_Guitar.pdf",
+                  "path": "Notes/Repetoare/VGM/Jump Up Superstar - Super Mario Odyssey/Jump_Up_Superstar-Electric_Guitar.pdf"
+                },
+                {
+                  "name": "Jump_Up_Superstar-Piano.pdf",
+                  "path": "Notes/Repetoare/VGM/Jump Up Superstar - Super Mario Odyssey/Jump_Up_Superstar-Piano.pdf"
+                },
+                {
+                  "name": "Jump_Up_Superstar-Tenor_Sax_1.pdf",
+                  "path": "Notes/Repetoare/VGM/Jump Up Superstar - Super Mario Odyssey/Jump_Up_Superstar-Tenor_Sax_1.pdf"
+                },
+                {
+                  "name": "Jump_Up_Superstar-Tenor_Sax_2.pdf",
+                  "path": "Notes/Repetoare/VGM/Jump Up Superstar - Super Mario Odyssey/Jump_Up_Superstar-Tenor_Sax_2.pdf"
+                },
+                {
+                  "name": "Jump_Up_Superstar-Trombone_1.pdf",
+                  "path": "Notes/Repetoare/VGM/Jump Up Superstar - Super Mario Odyssey/Jump_Up_Superstar-Trombone_1.pdf"
+                },
+                {
+                  "name": "Jump_Up_Superstar-Trombone_2.pdf",
+                  "path": "Notes/Repetoare/VGM/Jump Up Superstar - Super Mario Odyssey/Jump_Up_Superstar-Trombone_2.pdf"
+                },
+                {
+                  "name": "Jump_Up_Superstar-Trombone_3.pdf",
+                  "path": "Notes/Repetoare/VGM/Jump Up Superstar - Super Mario Odyssey/Jump_Up_Superstar-Trombone_3.pdf"
+                },
+                {
+                  "name": "Jump_Up_Superstar-Trumpet_1.pdf",
+                  "path": "Notes/Repetoare/VGM/Jump Up Superstar - Super Mario Odyssey/Jump_Up_Superstar-Trumpet_1.pdf"
+                },
+                {
+                  "name": "Jump_Up_Superstar-Trumpet_2.pdf",
+                  "path": "Notes/Repetoare/VGM/Jump Up Superstar - Super Mario Odyssey/Jump_Up_Superstar-Trumpet_2.pdf"
+                },
+                {
+                  "name": "Jump_Up_Superstar-Trumpet_3.pdf",
+                  "path": "Notes/Repetoare/VGM/Jump Up Superstar - Super Mario Odyssey/Jump_Up_Superstar-Trumpet_3.pdf"
+                },
+                {
+                  "name": "Jump_Up_Superstar-Trumpet_4.pdf",
+                  "path": "Notes/Repetoare/VGM/Jump Up Superstar - Super Mario Odyssey/Jump_Up_Superstar-Trumpet_4.pdf"
+                },
+                {
+                  "name": "Jump_Up_Superstar-Voice.pdf",
+                  "path": "Notes/Repetoare/VGM/Jump Up Superstar - Super Mario Odyssey/Jump_Up_Superstar-Voice.pdf"
+                },
+                {
+                  "name": "Jump_Up_Superstar.pdf",
+                  "path": "Notes/Repetoare/VGM/Jump Up Superstar - Super Mario Odyssey/Jump_Up_Superstar.pdf"
+                }
+              ]
+            },
+            {
+              "name": "Light Plane - Super Smash Bros Ultimate",
+              "folders": [],
+              "files": [
+                {
+                  "name": "Light_Plane-5-str._Electric_Bass.pdf",
+                  "path": "Notes/Repetoare/VGM/Light Plane - Super Smash Bros Ultimate/Light_Plane-5-str._Electric_Bass.pdf"
+                },
+                {
+                  "name": "Light_Plane-Alto_Saxophone.pdf",
+                  "path": "Notes/Repetoare/VGM/Light Plane - Super Smash Bros Ultimate/Light_Plane-Alto_Saxophone.pdf"
+                },
+                {
+                  "name": "Light_Plane-Drumset.pdf",
+                  "path": "Notes/Repetoare/VGM/Light Plane - Super Smash Bros Ultimate/Light_Plane-Drumset.pdf"
+                },
+                {
+                  "name": "Light_Plane-Electric_Piano.pdf",
+                  "path": "Notes/Repetoare/VGM/Light Plane - Super Smash Bros Ultimate/Light_Plane-Electric_Piano.pdf"
+                },
+                {
+                  "name": "Light_Plane-New_Age_Synthesizer.pdf",
+                  "path": "Notes/Repetoare/VGM/Light Plane - Super Smash Bros Ultimate/Light_Plane-New_Age_Synthesizer.pdf"
+                },
+                {
+                  "name": "Light_Plane-Saw_Synthesizer.pdf",
+                  "path": "Notes/Repetoare/VGM/Light Plane - Super Smash Bros Ultimate/Light_Plane-Saw_Synthesizer.pdf"
+                },
+                {
+                  "name": "Light_Plane-Tenor_Saxophone.pdf",
+                  "path": "Notes/Repetoare/VGM/Light Plane - Super Smash Bros Ultimate/Light_Plane-Tenor_Saxophone.pdf"
+                },
+                {
+                  "name": "Light_Plane-Warm_Synthesizer.pdf",
+                  "path": "Notes/Repetoare/VGM/Light Plane - Super Smash Bros Ultimate/Light_Plane-Warm_Synthesizer.pdf"
+                },
+                {
+                  "name": "Light_Plane-Women.pdf",
+                  "path": "Notes/Repetoare/VGM/Light Plane - Super Smash Bros Ultimate/Light_Plane-Women.pdf"
+                },
+                {
+                  "name": "Light_Plane.pdf",
+                  "path": "Notes/Repetoare/VGM/Light Plane - Super Smash Bros Ultimate/Light_Plane.pdf"
+                }
+              ]
+            },
+            {
               "name": "Luigi's Casino - Super Mario 64 DS",
               "folders": [],
               "files": [
@@ -10498,35 +10773,203 @@
             },
             {
               "name": "Main Menu - Wii Party",
+              "folders": [
+                {
+                  "name": "Leadsheets",
+                  "folders": [],
+                  "files": [
+                    {
+                      "name": "Wii Party Lead A.pdf",
+                      "path": "Notes/Repetoare/VGM/Main Menu - Wii Party/Leadsheets/Wii Party Lead A.pdf"
+                    },
+                    {
+                      "name": "Wii Party Lead C Bass TAB.pdf",
+                      "path": "Notes/Repetoare/VGM/Main Menu - Wii Party/Leadsheets/Wii Party Lead C Bass TAB.pdf"
+                    },
+                    {
+                      "name": "Wii Party Lead C Bass.pdf",
+                      "path": "Notes/Repetoare/VGM/Main Menu - Wii Party/Leadsheets/Wii Party Lead C Bass.pdf"
+                    },
+                    {
+                      "name": "Wii Party Lead C.pdf",
+                      "path": "Notes/Repetoare/VGM/Main Menu - Wii Party/Leadsheets/Wii Party Lead C.pdf"
+                    },
+                    {
+                      "name": "Wii Party Lead Eb Bass TAB.pdf",
+                      "path": "Notes/Repetoare/VGM/Main Menu - Wii Party/Leadsheets/Wii Party Lead Eb Bass TAB.pdf"
+                    },
+                    {
+                      "name": "Wii Party Lead Eb Bass.pdf",
+                      "path": "Notes/Repetoare/VGM/Main Menu - Wii Party/Leadsheets/Wii Party Lead Eb Bass.pdf"
+                    },
+                    {
+                      "name": "Wii Party Lead Eb.pdf",
+                      "path": "Notes/Repetoare/VGM/Main Menu - Wii Party/Leadsheets/Wii Party Lead Eb.pdf"
+                    }
+                  ]
+                },
+                {
+                  "name": "Score",
+                  "folders": [],
+                  "files": [
+                    {
+                      "name": "Main_Menu_-_Wii_Party-Alto_Saxophone.pdf",
+                      "path": "Notes/Repetoare/VGM/Main Menu - Wii Party/Score/Main_Menu_-_Wii_Party-Alto_Saxophone.pdf"
+                    },
+                    {
+                      "name": "Main_Menu_-_Wii_Party-Basso_elettrico.pdf",
+                      "path": "Notes/Repetoare/VGM/Main Menu - Wii Party/Score/Main_Menu_-_Wii_Party-Basso_elettrico.pdf"
+                    },
+                    {
+                      "name": "Main_Menu_-_Wii_Party-Basso_elettrico_(1).pdf",
+                      "path": "Notes/Repetoare/VGM/Main Menu - Wii Party/Score/Main_Menu_-_Wii_Party-Basso_elettrico_(1).pdf"
+                    },
+                    {
+                      "name": "Main_Menu_-_Wii_Party-Drums.pdf",
+                      "path": "Notes/Repetoare/VGM/Main Menu - Wii Party/Score/Main_Menu_-_Wii_Party-Drums.pdf"
+                    },
+                    {
+                      "name": "Main_Menu_-_Wii_Party-Maracas.pdf",
+                      "path": "Notes/Repetoare/VGM/Main Menu - Wii Party/Score/Main_Menu_-_Wii_Party-Maracas.pdf"
+                    },
+                    {
+                      "name": "Main_Menu_-_Wii_Party-Organo_Hammond.pdf",
+                      "path": "Notes/Repetoare/VGM/Main Menu - Wii Party/Score/Main_Menu_-_Wii_Party-Organo_Hammond.pdf"
+                    },
+                    {
+                      "name": "Main_Menu_-_Wii_Party-Organo_rotary.pdf",
+                      "path": "Notes/Repetoare/VGM/Main Menu - Wii Party/Score/Main_Menu_-_Wii_Party-Organo_rotary.pdf"
+                    },
+                    {
+                      "name": "Main_Menu_-_Wii_Party-Soprano_Saxophone.pdf",
+                      "path": "Notes/Repetoare/VGM/Main Menu - Wii Party/Score/Main_Menu_-_Wii_Party-Soprano_Saxophone.pdf"
+                    },
+                    {
+                      "name": "Main_Menu_-_Wii_Party-Triangolo.pdf",
+                      "path": "Notes/Repetoare/VGM/Main Menu - Wii Party/Score/Main_Menu_-_Wii_Party-Triangolo.pdf"
+                    },
+                    {
+                      "name": "Main_Menu_-_Wii_Party.pdf",
+                      "path": "Notes/Repetoare/VGM/Main Menu - Wii Party/Score/Main_Menu_-_Wii_Party.pdf"
+                    }
+                  ]
+                }
+              ],
+              "files": []
+            },
+            {
+              "name": "Mario Kart Stadium - Mario Kart 8",
               "folders": [],
               "files": [
                 {
-                  "name": "Wii Party Lead A.pdf",
-                  "path": "Notes/Repetoare/VGM/Main Menu - Wii Party/Wii Party Lead A.pdf"
+                  "name": "Mario_Kart_Stadium-Bass_Guitar.pdf",
+                  "path": "Notes/Repetoare/VGM/Mario Kart Stadium - Mario Kart 8/Mario_Kart_Stadium-Bass_Guitar.pdf"
                 },
                 {
-                  "name": "Wii Party Lead C Bass TAB.pdf",
-                  "path": "Notes/Repetoare/VGM/Main Menu - Wii Party/Wii Party Lead C Bass TAB.pdf"
+                  "name": "Mario_Kart_Stadium-Bb_Trumpet.pdf",
+                  "path": "Notes/Repetoare/VGM/Mario Kart Stadium - Mario Kart 8/Mario_Kart_Stadium-Bb_Trumpet.pdf"
                 },
                 {
-                  "name": "Wii Party Lead C Bass.pdf",
-                  "path": "Notes/Repetoare/VGM/Main Menu - Wii Party/Wii Party Lead C Bass.pdf"
+                  "name": "Mario_Kart_Stadium-Bb_Trumpet_(1).pdf",
+                  "path": "Notes/Repetoare/VGM/Mario Kart Stadium - Mario Kart 8/Mario_Kart_Stadium-Bb_Trumpet_(1).pdf"
                 },
                 {
-                  "name": "Wii Party Lead C.pdf",
-                  "path": "Notes/Repetoare/VGM/Main Menu - Wii Party/Wii Party Lead C.pdf"
+                  "name": "Mario_Kart_Stadium-Drumset.pdf",
+                  "path": "Notes/Repetoare/VGM/Mario Kart Stadium - Mario Kart 8/Mario_Kart_Stadium-Drumset.pdf"
                 },
                 {
-                  "name": "Wii Party Lead Eb Bass TAB.pdf",
-                  "path": "Notes/Repetoare/VGM/Main Menu - Wii Party/Wii Party Lead Eb Bass TAB.pdf"
+                  "name": "Mario_Kart_Stadium-Electric_Guitar.pdf",
+                  "path": "Notes/Repetoare/VGM/Mario Kart Stadium - Mario Kart 8/Mario_Kart_Stadium-Electric_Guitar.pdf"
                 },
                 {
-                  "name": "Wii Party Lead Eb Bass.pdf",
-                  "path": "Notes/Repetoare/VGM/Main Menu - Wii Party/Wii Party Lead Eb Bass.pdf"
+                  "name": "Mario_Kart_Stadium-Electric_Guitar_(1).pdf",
+                  "path": "Notes/Repetoare/VGM/Mario Kart Stadium - Mario Kart 8/Mario_Kart_Stadium-Electric_Guitar_(1).pdf"
                 },
                 {
-                  "name": "Wii Party Lead Eb.pdf",
-                  "path": "Notes/Repetoare/VGM/Main Menu - Wii Party/Wii Party Lead Eb.pdf"
+                  "name": "Mario_Kart_Stadium-Flute.pdf",
+                  "path": "Notes/Repetoare/VGM/Mario Kart Stadium - Mario Kart 8/Mario_Kart_Stadium-Flute.pdf"
+                },
+                {
+                  "name": "Mario_Kart_Stadium-Harp.pdf",
+                  "path": "Notes/Repetoare/VGM/Mario Kart Stadium - Mario Kart 8/Mario_Kart_Stadium-Harp.pdf"
+                },
+                {
+                  "name": "Mario_Kart_Stadium-Horn_in_F.pdf",
+                  "path": "Notes/Repetoare/VGM/Mario Kart Stadium - Mario Kart 8/Mario_Kart_Stadium-Horn_in_F.pdf"
+                },
+                {
+                  "name": "Mario_Kart_Stadium-Piano.pdf",
+                  "path": "Notes/Repetoare/VGM/Mario Kart Stadium - Mario Kart 8/Mario_Kart_Stadium-Piano.pdf"
+                },
+                {
+                  "name": "Mario_Kart_Stadium-Piccolo.pdf",
+                  "path": "Notes/Repetoare/VGM/Mario Kart Stadium - Mario Kart 8/Mario_Kart_Stadium-Piccolo.pdf"
+                },
+                {
+                  "name": "Mario_Kart_Stadium-Violins.pdf",
+                  "path": "Notes/Repetoare/VGM/Mario Kart Stadium - Mario Kart 8/Mario_Kart_Stadium-Violins.pdf"
+                },
+                {
+                  "name": "Mario_Kart_Stadium.pdf",
+                  "path": "Notes/Repetoare/VGM/Mario Kart Stadium - Mario Kart 8/Mario_Kart_Stadium.pdf"
+                }
+              ]
+            },
+            {
+              "name": "Mount Wario - Mario Kart 8",
+              "folders": [],
+              "files": [
+                {
+                  "name": "Mount_Wario-Alto_Saxophone.pdf",
+                  "path": "Notes/Repetoare/VGM/Mount Wario - Mario Kart 8/Mount_Wario-Alto_Saxophone.pdf"
+                },
+                {
+                  "name": "Mount_Wario-Baritone_Saxophone.pdf",
+                  "path": "Notes/Repetoare/VGM/Mount Wario - Mario Kart 8/Mount_Wario-Baritone_Saxophone.pdf"
+                },
+                {
+                  "name": "Mount_Wario-Bb_Trumpet.pdf",
+                  "path": "Notes/Repetoare/VGM/Mount Wario - Mario Kart 8/Mount_Wario-Bb_Trumpet.pdf"
+                },
+                {
+                  "name": "Mount_Wario-Drumset.pdf",
+                  "path": "Notes/Repetoare/VGM/Mount Wario - Mario Kart 8/Mount_Wario-Drumset.pdf"
+                },
+                {
+                  "name": "Mount_Wario-Electric_Bass.pdf",
+                  "path": "Notes/Repetoare/VGM/Mount Wario - Mario Kart 8/Mount_Wario-Electric_Bass.pdf"
+                },
+                {
+                  "name": "Mount_Wario-Electric_Guitar.pdf",
+                  "path": "Notes/Repetoare/VGM/Mount Wario - Mario Kart 8/Mount_Wario-Electric_Guitar.pdf"
+                },
+                {
+                  "name": "Mount_Wario-Piano.pdf",
+                  "path": "Notes/Repetoare/VGM/Mount Wario - Mario Kart 8/Mount_Wario-Piano.pdf"
+                },
+                {
+                  "name": "Mount_Wario-rhythm_section.pdf",
+                  "path": "Notes/Repetoare/VGM/Mount Wario - Mario Kart 8/Mount_Wario-rhythm_section.pdf"
+                },
+                {
+                  "name": "Mount_Wario-Tenor_Saxophone.pdf",
+                  "path": "Notes/Repetoare/VGM/Mount Wario - Mario Kart 8/Mount_Wario-Tenor_Saxophone.pdf"
+                },
+                {
+                  "name": "Mount_Wario-Trombone.pdf",
+                  "path": "Notes/Repetoare/VGM/Mount Wario - Mario Kart 8/Mount_Wario-Trombone.pdf"
+                },
+                {
+                  "name": "Mount_Wario-Violin.pdf",
+                  "path": "Notes/Repetoare/VGM/Mount Wario - Mario Kart 8/Mount_Wario-Violin.pdf"
+                },
+                {
+                  "name": "Mount_Wario-winds.pdf",
+                  "path": "Notes/Repetoare/VGM/Mount Wario - Mario Kart 8/Mount_Wario-winds.pdf"
+                },
+                {
+                  "name": "Mount_Wario.pdf",
+                  "path": "Notes/Repetoare/VGM/Mount Wario - Mario Kart 8/Mount_Wario.pdf"
                 }
               ]
             },
@@ -10551,6 +10994,102 @@
               ]
             },
             {
+              "name": "Photo Gallery - Wii Photo Channel",
+              "folders": [],
+              "files": [
+                {
+                  "name": "Photo_Gallery-Bass_Guitar.pdf",
+                  "path": "Notes/Repetoare/VGM/Photo Gallery - Wii Photo Channel/Photo_Gallery-Bass_Guitar.pdf"
+                },
+                {
+                  "name": "Photo_Gallery-Bassoons.pdf",
+                  "path": "Notes/Repetoare/VGM/Photo Gallery - Wii Photo Channel/Photo_Gallery-Bassoons.pdf"
+                },
+                {
+                  "name": "Photo_Gallery-Drumset.pdf",
+                  "path": "Notes/Repetoare/VGM/Photo Gallery - Wii Photo Channel/Photo_Gallery-Drumset.pdf"
+                },
+                {
+                  "name": "Photo_Gallery-Electric_Piano.pdf",
+                  "path": "Notes/Repetoare/VGM/Photo Gallery - Wii Photo Channel/Photo_Gallery-Electric_Piano.pdf"
+                },
+                {
+                  "name": "Photo_Gallery-Harpsichord.pdf",
+                  "path": "Notes/Repetoare/VGM/Photo Gallery - Wii Photo Channel/Photo_Gallery-Harpsichord.pdf"
+                },
+                {
+                  "name": "Photo_Gallery-Marimba_(Single_Staff).pdf",
+                  "path": "Notes/Repetoare/VGM/Photo Gallery - Wii Photo Channel/Photo_Gallery-Marimba_(Single_Staff).pdf"
+                },
+                {
+                  "name": "Photo_Gallery-Piano.pdf",
+                  "path": "Notes/Repetoare/VGM/Photo Gallery - Wii Photo Channel/Photo_Gallery-Piano.pdf"
+                },
+                {
+                  "name": "Photo_Gallery-Trumpets_in_Bb.pdf",
+                  "path": "Notes/Repetoare/VGM/Photo Gallery - Wii Photo Channel/Photo_Gallery-Trumpets_in_Bb.pdf"
+                },
+                {
+                  "name": "Photo_Gallery-Viola.pdf",
+                  "path": "Notes/Repetoare/VGM/Photo Gallery - Wii Photo Channel/Photo_Gallery-Viola.pdf"
+                },
+                {
+                  "name": "Photo_Gallery-Violin_I.pdf",
+                  "path": "Notes/Repetoare/VGM/Photo Gallery - Wii Photo Channel/Photo_Gallery-Violin_I.pdf"
+                },
+                {
+                  "name": "Photo_Gallery.pdf",
+                  "path": "Notes/Repetoare/VGM/Photo Gallery - Wii Photo Channel/Photo_Gallery.pdf"
+                }
+              ]
+            },
+            {
+              "name": "Rainbow Road - Mario Kart 3DS",
+              "folders": [],
+              "files": [
+                {
+                  "name": "Alto Saxophone.pdf",
+                  "path": "Notes/Repetoare/VGM/Rainbow Road - Mario Kart 3DS/Alto Saxophone.pdf"
+                },
+                {
+                  "name": "Bass Synth.pdf",
+                  "path": "Notes/Repetoare/VGM/Rainbow Road - Mario Kart 3DS/Bass Synth.pdf"
+                },
+                {
+                  "name": "Drums.pdf",
+                  "path": "Notes/Repetoare/VGM/Rainbow Road - Mario Kart 3DS/Drums.pdf"
+                },
+                {
+                  "name": "E Bass.pdf",
+                  "path": "Notes/Repetoare/VGM/Rainbow Road - Mario Kart 3DS/E Bass.pdf"
+                },
+                {
+                  "name": "Main Score.pdf",
+                  "path": "Notes/Repetoare/VGM/Rainbow Road - Mario Kart 3DS/Main Score.pdf"
+                },
+                {
+                  "name": "Saw Synth.pdf",
+                  "path": "Notes/Repetoare/VGM/Rainbow Road - Mario Kart 3DS/Saw Synth.pdf"
+                },
+                {
+                  "name": "Sine Synth.pdf",
+                  "path": "Notes/Repetoare/VGM/Rainbow Road - Mario Kart 3DS/Sine Synth.pdf"
+                },
+                {
+                  "name": "Soprano Saxophone.pdf",
+                  "path": "Notes/Repetoare/VGM/Rainbow Road - Mario Kart 3DS/Soprano Saxophone.pdf"
+                },
+                {
+                  "name": "String Synth.pdf",
+                  "path": "Notes/Repetoare/VGM/Rainbow Road - Mario Kart 3DS/String Synth.pdf"
+                },
+                {
+                  "name": "Trumpet.pdf",
+                  "path": "Notes/Repetoare/VGM/Rainbow Road - Mario Kart 3DS/Trumpet.pdf"
+                }
+              ]
+            },
+            {
               "name": "Rito Village - Breath Of the Wild",
               "folders": [],
               "files": [
@@ -10571,12 +11110,136 @@
               ]
             },
             {
+              "name": "Spin Off - Wii Party",
+              "folders": [],
+              "files": [
+                {
+                  "name": "Spin-Off-Alto_Saxophone.pdf",
+                  "path": "Notes/Repetoare/VGM/Spin Off - Wii Party/Spin-Off-Alto_Saxophone.pdf"
+                },
+                {
+                  "name": "Spin-Off-Bb_Trumpet_1.pdf",
+                  "path": "Notes/Repetoare/VGM/Spin Off - Wii Party/Spin-Off-Bb_Trumpet_1.pdf"
+                },
+                {
+                  "name": "Spin-Off-Bb_Trumpet_2.pdf",
+                  "path": "Notes/Repetoare/VGM/Spin Off - Wii Party/Spin-Off-Bb_Trumpet_2.pdf"
+                },
+                {
+                  "name": "Spin-Off-Double_Bass.pdf",
+                  "path": "Notes/Repetoare/VGM/Spin Off - Wii Party/Spin-Off-Double_Bass.pdf"
+                },
+                {
+                  "name": "Spin-Off-Drumset.pdf",
+                  "path": "Notes/Repetoare/VGM/Spin Off - Wii Party/Spin-Off-Drumset.pdf"
+                },
+                {
+                  "name": "Spin-Off-Piano.pdf",
+                  "path": "Notes/Repetoare/VGM/Spin Off - Wii Party/Spin-Off-Piano.pdf"
+                },
+                {
+                  "name": "Spin-Off-Tenor_Saxophone.pdf",
+                  "path": "Notes/Repetoare/VGM/Spin Off - Wii Party/Spin-Off-Tenor_Saxophone.pdf"
+                },
+                {
+                  "name": "Spin-Off-Trombone_1.pdf",
+                  "path": "Notes/Repetoare/VGM/Spin Off - Wii Party/Spin-Off-Trombone_1.pdf"
+                },
+                {
+                  "name": "Spin-Off-Trombone_2.pdf",
+                  "path": "Notes/Repetoare/VGM/Spin Off - Wii Party/Spin-Off-Trombone_2.pdf"
+                },
+                {
+                  "name": "Spin-Off.pdf",
+                  "path": "Notes/Repetoare/VGM/Spin Off - Wii Party/Spin-Off.pdf"
+                }
+              ]
+            },
+            {
+              "name": "Sunshine Airport - Mario Kart 8",
+              "folders": [],
+              "files": [
+                {
+                  "name": "Sunshine_Airport-Acoustic_Guitar.pdf",
+                  "path": "Notes/Repetoare/VGM/Sunshine Airport - Mario Kart 8/Sunshine_Airport-Acoustic_Guitar.pdf"
+                },
+                {
+                  "name": "Sunshine_Airport-Alto_Saxophone.pdf",
+                  "path": "Notes/Repetoare/VGM/Sunshine Airport - Mario Kart 8/Sunshine_Airport-Alto_Saxophone.pdf"
+                },
+                {
+                  "name": "Sunshine_Airport-Bass_Synthesizer.pdf",
+                  "path": "Notes/Repetoare/VGM/Sunshine Airport - Mario Kart 8/Sunshine_Airport-Bass_Synthesizer.pdf"
+                },
+                {
+                  "name": "Sunshine_Airport-Drumset.pdf",
+                  "path": "Notes/Repetoare/VGM/Sunshine Airport - Mario Kart 8/Sunshine_Airport-Drumset.pdf"
+                },
+                {
+                  "name": "Sunshine_Airport-Electric_Piano.pdf",
+                  "path": "Notes/Repetoare/VGM/Sunshine Airport - Mario Kart 8/Sunshine_Airport-Electric_Piano.pdf"
+                },
+                {
+                  "name": "Sunshine_Airport-Glockenspiel.pdf",
+                  "path": "Notes/Repetoare/VGM/Sunshine Airport - Mario Kart 8/Sunshine_Airport-Glockenspiel.pdf"
+                },
+                {
+                  "name": "Sunshine_Airport-Shaker.pdf",
+                  "path": "Notes/Repetoare/VGM/Sunshine Airport - Mario Kart 8/Sunshine_Airport-Shaker.pdf"
+                },
+                {
+                  "name": "Sunshine_Airport-Soprano_Saxophone.pdf",
+                  "path": "Notes/Repetoare/VGM/Sunshine Airport - Mario Kart 8/Sunshine_Airport-Soprano_Saxophone.pdf"
+                },
+                {
+                  "name": "Sunshine_Airport-Violin.pdf",
+                  "path": "Notes/Repetoare/VGM/Sunshine Airport - Mario Kart 8/Sunshine_Airport-Violin.pdf"
+                },
+                {
+                  "name": "Sunshine_Airport-Xylophone.pdf",
+                  "path": "Notes/Repetoare/VGM/Sunshine Airport - Mario Kart 8/Sunshine_Airport-Xylophone.pdf"
+                },
+                {
+                  "name": "Sunshine_Airport.pdf",
+                  "path": "Notes/Repetoare/VGM/Sunshine Airport - Mario Kart 8/Sunshine_Airport.pdf"
+                }
+              ]
+            },
+            {
               "name": "Thank You For Your Patience - FNAF Sim",
               "folders": [],
               "files": [
                 {
                   "name": "Thank You For Your Patience Lead Sheet.pdf",
                   "path": "Notes/Repetoare/VGM/Thank You For Your Patience - FNAF Sim/Thank You For Your Patience Lead Sheet.pdf"
+                },
+                {
+                  "name": "Thank_You_For_Your_Patience-Drumset.pdf",
+                  "path": "Notes/Repetoare/VGM/Thank You For Your Patience - FNAF Sim/Thank_You_For_Your_Patience-Drumset.pdf"
+                },
+                {
+                  "name": "Thank_You_For_Your_Patience-Electric_Bass.pdf",
+                  "path": "Notes/Repetoare/VGM/Thank You For Your Patience - FNAF Sim/Thank_You_For_Your_Patience-Electric_Bass.pdf"
+                },
+                {
+                  "name": "Thank_You_For_Your_Patience-Electric_Piano.pdf",
+                  "path": "Notes/Repetoare/VGM/Thank You For Your Patience - FNAF Sim/Thank_You_For_Your_Patience-Electric_Piano.pdf"
+                },
+                {
+                  "name": "Thank_You_For_Your_Patience-Hammond_Organ.pdf",
+                  "path": "Notes/Repetoare/VGM/Thank You For Your Patience - FNAF Sim/Thank_You_For_Your_Patience-Hammond_Organ.pdf"
+                },
+                {
+                  "name": "Thank_You_For_Your_Patience-Shaker.pdf",
+                  "path": "Notes/Repetoare/VGM/Thank You For Your Patience - FNAF Sim/Thank_You_For_Your_Patience-Shaker.pdf"
+                },
+                {
+                  "name": "Thank_You_For_Your_Patience-Vibraphone.pdf",
+                  "path": "Notes/Repetoare/VGM/Thank You For Your Patience - FNAF Sim/Thank_You_For_Your_Patience-Vibraphone.pdf"
+                },
+                {
+                  "name": "Thank_You_For_Your_Patience.pdf",
+                  "path": "Notes/Repetoare/VGM/Thank You For Your Patience - FNAF Sim/Thank_You_For_Your_Patience.pdf"
                 }
               ]
             },
@@ -10591,6 +11254,84 @@
                 {
                   "name": "Wii Play Title Lead.pdf",
                   "path": "Notes/Repetoare/VGM/Title - Wii Play/Wii Play Title Lead.pdf"
+                }
+              ]
+            },
+            {
+              "name": "Title Theme - Mario Kart 8",
+              "folders": [],
+              "files": [
+                {
+                  "name": "Title_Theme-Alto_Sax_1.pdf",
+                  "path": "Notes/Repetoare/VGM/Title Theme - Mario Kart 8/Title_Theme-Alto_Sax_1.pdf"
+                },
+                {
+                  "name": "Title_Theme-Bari_Sax.pdf",
+                  "path": "Notes/Repetoare/VGM/Title Theme - Mario Kart 8/Title_Theme-Bari_Sax.pdf"
+                },
+                {
+                  "name": "Title_Theme-Bongos.pdf",
+                  "path": "Notes/Repetoare/VGM/Title Theme - Mario Kart 8/Title_Theme-Bongos.pdf"
+                },
+                {
+                  "name": "Title_Theme-Drums.pdf",
+                  "path": "Notes/Repetoare/VGM/Title Theme - Mario Kart 8/Title_Theme-Drums.pdf"
+                },
+                {
+                  "name": "Title_Theme-Electric_Bass.pdf",
+                  "path": "Notes/Repetoare/VGM/Title Theme - Mario Kart 8/Title_Theme-Electric_Bass.pdf"
+                },
+                {
+                  "name": "Title_Theme-Keyboard_1.pdf",
+                  "path": "Notes/Repetoare/VGM/Title Theme - Mario Kart 8/Title_Theme-Keyboard_1.pdf"
+                },
+                {
+                  "name": "Title_Theme-Keyboard_2.pdf",
+                  "path": "Notes/Repetoare/VGM/Title Theme - Mario Kart 8/Title_Theme-Keyboard_2.pdf"
+                },
+                {
+                  "name": "Title_Theme-Keyboard_3.pdf",
+                  "path": "Notes/Repetoare/VGM/Title Theme - Mario Kart 8/Title_Theme-Keyboard_3.pdf"
+                },
+                {
+                  "name": "Title_Theme-Keyboard_4.pdf",
+                  "path": "Notes/Repetoare/VGM/Title Theme - Mario Kart 8/Title_Theme-Keyboard_4.pdf"
+                },
+                {
+                  "name": "Title_Theme-Lead_Guitar.pdf",
+                  "path": "Notes/Repetoare/VGM/Title Theme - Mario Kart 8/Title_Theme-Lead_Guitar.pdf"
+                },
+                {
+                  "name": "Title_Theme-Rhythm_Guitar.pdf",
+                  "path": "Notes/Repetoare/VGM/Title Theme - Mario Kart 8/Title_Theme-Rhythm_Guitar.pdf"
+                },
+                {
+                  "name": "Title_Theme-Tenor_Sax_1.pdf",
+                  "path": "Notes/Repetoare/VGM/Title Theme - Mario Kart 8/Title_Theme-Tenor_Sax_1.pdf"
+                },
+                {
+                  "name": "Title_Theme-Trombone_1.pdf",
+                  "path": "Notes/Repetoare/VGM/Title Theme - Mario Kart 8/Title_Theme-Trombone_1.pdf"
+                },
+                {
+                  "name": "Title_Theme-Trombone_2.pdf",
+                  "path": "Notes/Repetoare/VGM/Title Theme - Mario Kart 8/Title_Theme-Trombone_2.pdf"
+                },
+                {
+                  "name": "Title_Theme-Trumpet_1.pdf",
+                  "path": "Notes/Repetoare/VGM/Title Theme - Mario Kart 8/Title_Theme-Trumpet_1.pdf"
+                },
+                {
+                  "name": "Title_Theme-Trumpet_2.pdf",
+                  "path": "Notes/Repetoare/VGM/Title Theme - Mario Kart 8/Title_Theme-Trumpet_2.pdf"
+                },
+                {
+                  "name": "Title_Theme-Trumpet_3.pdf",
+                  "path": "Notes/Repetoare/VGM/Title Theme - Mario Kart 8/Title_Theme-Trumpet_3.pdf"
+                },
+                {
+                  "name": "Title_Theme.pdf",
+                  "path": "Notes/Repetoare/VGM/Title Theme - Mario Kart 8/Title_Theme.pdf"
                 }
               ]
             },
