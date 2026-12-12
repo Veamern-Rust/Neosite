@@ -1,34 +1,42 @@
 <!DOCTYPE html>
-<html lang='en'>
-
-
-	<head>
-		<title>Title</title>
-		<meta charset='utf-8'>
-		<meta name='viewport' content='width=device-width, initial-scale=1.0, viewport-fit=cover'>
-		<link rel='stylesheet' href='/css/output.css'>
-		<script></script>
-		<link rel='stylesheet' type='text/css' href='#'>
-		<style></style>
-
-		<script src="https://cdn.tailwindcss.com/3.4.17"></script>
-	</head>
-
-
-	<body class="bg-stone-50 text-stone-900 antialiased">
-
-		<header>
-		</header>
-
-		<main class="mx-auto max-w-5xl px-4 py-6 sm:px-6 sm:py-10">
-			<h1 class="mb-6 text-2xl font-semibold sm:text-3xl">Vetles Notegrav</h1>
-			<div id="root" class="space-y-2">Loading...</div>
-		</main>
-
-		<footer>
-		</footer>
-
-		<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vetles Notegrav</title>
+<!-- Tailwind Play CDN: fine for now, can be swapped for a real build later -->
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<style>
+  /* Book-cover background. A fixed element instead of background-attachment: fixed,
+     because iOS Safari ignores the latter. All textures are generated, no image files. */
+  .cover {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background-color: #3b1218;
+    background-image:
+      /* fine grain */
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"),
+      /* cloth weave */
+      repeating-linear-gradient(0deg, rgba(255,255,255,.04) 0 1px, transparent 1px 3px),
+      repeating-linear-gradient(90deg, rgba(0,0,0,.12) 0 1px, transparent 1px 3px),
+      /* light falloff / vignette */
+      radial-gradient(ellipse at 30% 15%, #7a2736 0%, #4a1520 50%, #1f080d 100%);
+  }
+</style>
+</head>
+<body class="min-h-screen text-amber-50 antialiased">
+<div class="cover" aria-hidden="true"></div>
+ 
+<main class="mx-auto max-w-5xl px-2 py-4 sm:px-6 sm:py-10">
+  <!-- Frosted panel: blurs the cover texture behind the content -->
+  <div class="rounded-2xl border border-white/15 bg-white/10 p-3 shadow-2xl backdrop-blur-md sm:p-6">
+    <h1 class="mb-5 text-2xl font-semibold tracking-wide text-amber-200 sm:text-3xl">Notes</h1>
+    <div id="root" class="space-y-2">Loading…</div>
+  </div>
+</main>
+ 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 <script>
 if (window.pdfjsLib) {
   pdfjsLib.GlobalWorkerOptions.workerSrc =
@@ -46,6 +54,24 @@ function el(tag, props = {}, children = []) {
   return e;
 }
  
+// ---- depth colours ----------------------------------------------------
+// Depth 0 = light parchment/gold, each level deeper = darker and a little redder.
+// Text flips from dark to light once the background gets dark enough.
+function levelColors(depth) {
+  const d = Math.min(depth, 6);
+  const hue = 40 - d * 4;                       // gold -> rust
+  const sat = 45;
+  const L = Math.max(10, 88 - d * 13);          // 88, 75, 62, 49, 36, 23, 10
+  const hsl = (l, s = sat) => `hsl(${hue} ${s}% ${l}%)`;
+  const light = L >= 55;
+  return {
+    head: `linear-gradient(to bottom, ${hsl(L + 3)}, ${hsl(L - 3)})`,
+    body: hsl(Math.max(6, L - 5)),
+    border: hsl(Math.min(95, L + 10)),
+    text: light ? "hsl(30 40% 14%)" : "hsl(40 50% 94%)"
+  };
+}
+ 
 // ---- PDF render queue: only 2 at a time, keeps iOS Safari memory in check ----
 const queue = [];
 let active = 0;
@@ -61,7 +87,7 @@ function pump() {
  
 // ---- thumbnails ----
 const THUMB_BOX =
-  "flex aspect-[3/4] items-center justify-center overflow-hidden rounded-md border border-stone-200 bg-white shadow-sm";
+  "flex aspect-[3/4] items-center justify-center overflow-hidden rounded-md border border-stone-300 bg-white shadow-md";
 const THUMB_FIT = "max-h-full max-w-full object-contain";
  
 function placeholder(label) {
@@ -105,17 +131,17 @@ function makeThumb(file) {
  
 // ---- rendering ----
 function renderFile(file) {
-  const link = el("a", {
+  return el("a", {
     href: encodeURI(file.path), target: "_blank", rel: "noopener",
     className: "group block"
   }, [
-    el("div", { className: THUMB_BOX + " transition group-active:scale-95 sm:group-hover:shadow-md" }, [makeThumb(file)]),
+    el("div", { className: THUMB_BOX + " transition group-active:scale-95 sm:group-hover:shadow-xl" }, [makeThumb(file)]),
+    // colour is inherited from the folder body, so titles stay readable at every depth
     el("div", {
       className: "mt-2 line-clamp-2 break-words text-center text-sm leading-tight",
       textContent: title(file.name)
     })
   ]);
-  return link;
 }
  
 function renderGallery(files) {
@@ -126,27 +152,36 @@ function renderGallery(files) {
   return grid;
 }
  
-function renderFolder(folder) {
+function renderFolder(folder, depth = 0) {
+  const c = levelColors(depth);
+ 
   const details = el("details", {
-    className: "group/f overflow-hidden rounded-lg border border-stone-200 bg-white"
+    className: "group/f overflow-hidden rounded-lg border shadow-md"
   });
+  details.style.borderColor = c.border;
  
   // list-none + webkit marker rule: Safari still draws its own arrow otherwise
   const summary = el("summary", {
     className:
       "flex min-h-[48px] cursor-pointer list-none items-center justify-between gap-3 px-4 py-3 " +
-      "font-medium select-none active:bg-stone-100 [&::-webkit-details-marker]:hidden"
+      "font-medium select-none active:brightness-90 [&::-webkit-details-marker]:hidden"
   }, [
     el("span", { textContent: folder.name }),
     el("span", {
-      className: "text-stone-400 transition-transform group-open/f:rotate-90",
+      className: "opacity-60 transition-transform group-open/f:rotate-90",
       textContent: "›"
     })
   ]);
+  summary.style.background = c.head;
+  summary.style.color = c.text;
   details.append(summary);
  
+  const body = el("div", { className: "space-y-2 border-t px-3 pb-3" });
+  body.style.background = c.body;
+  body.style.color = c.text;
+  body.style.borderColor = c.border;
+ 
   // Build contents lazily on first open
-  const body = el("div", { className: "space-y-2 border-t border-stone-200 px-3 pb-3" });
   let built = false;
   details.addEventListener("toggle", () => {
     if (!details.open || built) return;
@@ -154,7 +189,7 @@ function renderFolder(folder) {
     if (folder.files.length) body.append(renderGallery(folder.files));
     if (folder.folders.length) {
       const subs = el("div", { className: "space-y-2 pt-3" });
-      folder.folders.forEach(s => subs.append(renderFolder(s)));
+      folder.folders.forEach(s => subs.append(renderFolder(s, depth + 1)));
       body.append(subs);
     }
     details.append(body);
@@ -167,15 +202,13 @@ fetch("notes.json")
   .then(root => {
     const container = document.getElementById("root");
     container.textContent = "";
-    root.folders.forEach(f => container.append(renderFolder(f)));
+    root.folders.forEach(f => container.append(renderFolder(f, 0)));
     if (root.files.length) container.append(renderGallery(root.files));
   })
   .catch(err => {
     document.getElementById("root").textContent = "Could not load notes.json (" + err + ")";
   });
 </script>
-	
-	</body>
-
-
+</body>
 </html>
+ 
