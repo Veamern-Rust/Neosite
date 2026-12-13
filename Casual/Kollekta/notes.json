@@ -3613,7 +3613,46 @@
     },
     {
       "name": "Material",
-      "folders": [],
+      "folders": [
+        {
+          "name": "The Chicken",
+          "folders": [],
+          "files": [
+            {
+              "name": "T-5-str._Electric_Bass.pdf",
+              "path": "Notes/Material/The Chicken/T-5-str._Electric_Bass.pdf"
+            },
+            {
+              "name": "T-Bass_(Trombone).pdf",
+              "path": "Notes/Material/The Chicken/T-Bass_(Trombone).pdf"
+            },
+            {
+              "name": "T-Bb_Trumpet_1.pdf",
+              "path": "Notes/Material/The Chicken/T-Bb_Trumpet_1.pdf"
+            },
+            {
+              "name": "T-Bb_Trumpet_2.pdf",
+              "path": "Notes/Material/The Chicken/T-Bb_Trumpet_2.pdf"
+            },
+            {
+              "name": "T-Drumset.pdf",
+              "path": "Notes/Material/The Chicken/T-Drumset.pdf"
+            },
+            {
+              "name": "T-Flute.pdf",
+              "path": "Notes/Material/The Chicken/T-Flute.pdf"
+            },
+            {
+              "name": "T-Piano.pdf",
+              "path": "Notes/Material/The Chicken/T-Piano.pdf"
+            },
+            {
+              "name": "T.pdf",
+              "path": "Notes/Material/The Chicken/T.pdf"
+            }
+          ]
+        }
+      ],
       "files": [
         {
           "name": "C Skala.pdf",
